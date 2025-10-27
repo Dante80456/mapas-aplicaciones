@@ -1,0 +1,1 @@
+Coloca aquí tu imagen custom_marker.png para el marcador personalizado.
